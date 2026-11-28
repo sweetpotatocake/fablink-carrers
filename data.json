@@ -892,14 +892,14 @@
       "id": "job9"
     }
   ],
-  "checkedAt": "2026-11-28",
+  "checkedAt": "2026-11-29",
   "sync": {
     "mode": "public-rss-search",
-    "lastAttemptAt": "2026-11-28 09:05 KST",
-    "lastSearchSuccessAt": "2026-11-28 09:05 KST",
+    "lastAttemptAt": "2026-11-29 08:59 KST",
+    "lastSearchSuccessAt": "2026-11-29 08:59 KST",
     "searchQueries": 29,
     "queriesSucceeded": 29,
-    "candidatePages": 130,
+    "candidatePages": 85,
     "freshlyVerified": 0,
     "firmsCheckedThisRun": 20,
     "totalRegisteredFirms": 137,
