@@ -771,14 +771,14 @@
     }
   ],
   "jobs": [],
-  "checkedAt": "2026-12-04",
+  "checkedAt": "2026-12-05",
   "sync": {
     "mode": "public-rss-search",
-    "lastAttemptAt": "2026-12-04 10:27 KST",
-    "lastSearchSuccessAt": "2026-12-04 10:27 KST",
+    "lastAttemptAt": "2026-12-05 09:12 KST",
+    "lastSearchSuccessAt": "2026-12-05 09:12 KST",
     "searchQueries": 29,
     "queriesSucceeded": 29,
-    "candidatePages": 32,
+    "candidatePages": 119,
     "freshlyVerified": 0,
     "firmsCheckedThisRun": 20,
     "totalRegisteredFirms": 137,
