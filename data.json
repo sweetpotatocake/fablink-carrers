@@ -771,16 +771,16 @@
     }
   ],
   "jobs": [],
-  "checkedAt": "2026-12-09",
+  "checkedAt": "2026-12-10",
   "sync": {
     "mode": "public-rss-search",
-    "lastAttemptAt": "2026-12-09 09:18 KST",
-    "lastSearchSuccessAt": "2026-12-09 09:18 KST",
-    "searchQueries": 28,
-    "queriesSucceeded": 28,
-    "candidatePages": 128,
+    "lastAttemptAt": "2026-12-10 09:26 KST",
+    "lastSearchSuccessAt": "2026-12-10 09:26 KST",
+    "searchQueries": 29,
+    "queriesSucceeded": 29,
+    "candidatePages": 119,
     "freshlyVerified": 0,
-    "firmsCheckedThisRun": 19,
+    "firmsCheckedThisRun": 20,
     "totalRegisteredFirms": 137,
     "scope": "Bing 공개 RSS 검색 기반 · 구조화 데이터가 확인된 일부 공고만 표시 · 전체 채용공고 수집 아님"
   }
